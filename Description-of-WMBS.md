@@ -1,4 +1,4 @@
-# Windows 10 Mobile Browser Streaming System
+# Description of WMBS (Windows 10 Mobile Browser Streaming System)
 
 ## Intro
 Windows 10 Mobile Browser Streaming System (WMBS, in short) is a Browser-as-a-Service solution that allows you to use the modern Internet on Windows 10 Mobile devices[1]. Unlike other browsers on this platform, WMBS does not use the outdated EdgeHTML engine.
