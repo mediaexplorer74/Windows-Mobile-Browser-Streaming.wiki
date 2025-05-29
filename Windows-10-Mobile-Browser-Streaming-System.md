@@ -33,3 +33,13 @@ It requires a PC running Windows 10 or 11 on the same network as the phone [2]. 
 Note: the address suggested by the Assistant may not always work. In that case, open your PC’s network settings and enter the current IP address manually.
 
 * Configure any other connection settings as desired and click "Connect." All done!
+
+## Audio Transmission - Beta Testing
+
+Despite the preliminary testing, the audio transmission feature is enabled by default. You can disable or enable it on the connection page. You do not have to specify the address for audio connection manually. In most cases, it is correctly detected automatically.
+
+* Known Issues:
+
+- Sometimes the audio may begin playing only after some time following the server start
+- Overall audio quality is low
+- Background audio playback is not supported
